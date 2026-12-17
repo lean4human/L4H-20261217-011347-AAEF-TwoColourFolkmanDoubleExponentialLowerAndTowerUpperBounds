@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011347-AAEF-TwoColourFolkmanDoubleExponentialLowerAndTowerUpperBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ede69212007bd07386169e3c9dcec6d9397046115e25a0cc43ba96e1993c68c7",
+      "source": {
+        "revision": "734937f4bea566c7d7a78cd675cfcc38cf94081b",
+        "path": "README.md",
+        "sha256": "30352e7d65009a9186db1eecffc0e2d42a2c3f8062d90f5b45bf10aba7363c16",
+        "authors": [
+          "CGandGameEngineLearner"
+        ],
+        "locator": "Goldbach Proofs, task L-erdos-p531, lines 7–11 of the fixed task file in pull request 7768. Issue 7766 gives the same specification in Proposed answer and scope and Precise Lean target.",
+        "prior_credit": "Paul Erdős recorded the quantitative question in 1973 and credited Sanders and Folkman and the earlier work of Rado for finiteness. Balogh, Eberhard, Narayanan, Treglown and Wagner proved the lower bound for the range used here. Taylor developed the finite-unions bound, and Setyawan gave the stated alternating tower bound for finite unions and its transfer to integer sums. Patrick White's working report records the first two values and the exhaustive check at the second threshold."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $k$, let $F(k)$ be the least positive integer $N$ such that every colouring $\\chi\\colon [N]\\to\\{0,1\\}$ admits a set $A\\subseteq[N]$ with $|A|=k$ for which every sum $\\sum_{a\\in B}a$ over a nonempty subset $B\\subseteq A$ lies in $[N]$ and has the same colour.\n\nDefine the integer sequence $T$ by $T(0)=1$ and $T(i+1)=2^{3^{T(i)}}$ for every nonnegative integer $i$.\n\nThe first two thresholds are $F(1)=1$ and $F(2)=9$. For every integer $k\\geq 2$, the threshold satisfies\n\n$$2^{\\,2^{k-1}/k}\\leq F(k)\\leq 2^{T(2(k-1))}$$",
+          "title": "Double-exponential lower and tower upper bounds for the two-colour Folkman number",
+          "value": "The finite-sums forcing threshold has explicit bounds at two different scales. Formalizing this specification fixes the interval containment, the two small values and the exact heights and bases in the inequalities."
+        },
+        "zh": {
+          "statement": "对正整数 $k$，令 $F(k)$ 为满足以下性质的最小正整数 $N$。对任意二染色 $\\chi\\colon [N]\\to\\{0,1\\}$，存在集合 $A\\subseteq[N]$，满足 $|A|=k$，且每个非空子集 $B\\subseteq A$ 的元素和 $\\sum_{a\\in B}a$ 都在 $[N]$ 内，并且这些和同色。\n\n定义整数数列 $T$，令 $T(0)=1$，并对每个非负整数 $i$ 令 $T(i+1)=2^{3^{T(i)}}$。\n\n前两个阈值为 $F(1)=1$ 和 $F(2)=9$。对每个整数 $k\\geq 2$，都有\n\n$$2^{\\,2^{k-1}/k}\\leq F(k)\\leq 2^{T(2(k-1))}$$。",
+          "title": "两色 Folkman 数的双指数下界与指数塔上界",
+          "value": "这项定量陈述给出有限和阈值的两个尺度。形式化固定了子集和的区间条件、前两个阈值，以及不等式中指数塔的高度和底数。"
+        }
+      }
+    }
+  }
 }
